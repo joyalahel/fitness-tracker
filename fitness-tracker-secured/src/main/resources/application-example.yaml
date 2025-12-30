@@ -1,0 +1,15 @@
+spring:
+  data:
+    mongodb:
+      authentication-database: admin
+      username: ${MONGODB_USERNAME}
+      password: ${MONGODB_PASSWORD}
+      database: ${MONGODB_DATABASE:fitness-tracker}
+      port: ${MONGODB_PORT:27017}
+      host: ${MONGODB_HOST:localhost}
+
+jwt:
+  secret: ${JWT_SECRET}
+  cookie:
+    name: ${JWT_COOKIE_NAME:subproblem}
+    expirationDate: ${JWT_EXPIRATION:86400000}
