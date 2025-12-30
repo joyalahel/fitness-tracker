@@ -83,9 +83,3 @@ For production deployment, ensure:
 6.  Application logs don't contain sensitive information
 DB Connection Issues
 
-
-For issues and questions, please open an issue on GitHub.
-
----
-
-**⚠️ Security Reminder**: Never commit files containing credentials, secrets, or API keys to version control. Always use environment variables or secure secret management solutions.
